@@ -1,20 +1,21 @@
 {
-  "updated": "2026-12-01T11:53:44.076Z",
+  "updated": "2026-12-02T18:15:05.423Z",
   "lastSync": {
-    "at": "2026-12-01T11:53:44.076Z",
+    "at": "2026-12-02T18:15:05.423Z",
     "ok": true,
     "source": "github-actions",
     "readingCount": 3,
     "upNextCount": 8,
     "changes": [
-      "Beartown (Beartown, #1): 43% → 72%"
+      "Started Catching Fire (The Hunger Games, #2)",
+      "Left currently reading: Beartown (Beartown, #1)"
     ],
     "warning": null,
     "error": null,
     "reading": [
       {
-        "title": "Beartown (Beartown, #1)",
-        "progress": 72
+        "title": "Catching Fire (The Hunger Games, #2)",
+        "progress": null
       },
       {
         "title": "A Court of Wings and Ruin (A Court of Thorns and Roses, #3)",
@@ -54,12 +55,12 @@
   },
   "currentlyReading": [
     {
-      "title": "Beartown (Beartown, #1)",
-      "author": "Fredrik Backman",
-      "goodreadsId": "33413128",
+      "title": "Catching Fire (The Hunger Games, #2)",
+      "author": "Suzanne Collins",
+      "goodreadsId": "6148028",
       "isbn": "",
-      "image": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1482108618l/33413128.jpg",
-      "progress": 72
+      "image": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1586722941l/6148028.jpg",
+      "progress": null
     },
     {
       "title": "A Court of Wings and Ruin (A Court of Thorns and Roses, #3)",
