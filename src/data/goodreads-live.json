@@ -1,20 +1,20 @@
 {
-  "updated": "2026-12-02T18:15:05.423Z",
+  "updated": "2026-12-07T04:17:35.857Z",
   "lastSync": {
-    "at": "2026-12-02T18:15:05.423Z",
+    "at": "2026-12-07T04:17:35.857Z",
     "ok": true,
     "source": "github-actions",
     "readingCount": 3,
     "upNextCount": 8,
     "changes": [
-      "Started Catching Fire (The Hunger Games, #2)",
-      "Left currently reading: Beartown (Beartown, #1)"
+      "Started Mockingjay (The Hunger Games, #3)",
+      "Left currently reading: Catching Fire (The Hunger Games, #2)"
     ],
     "warning": null,
     "error": null,
     "reading": [
       {
-        "title": "Catching Fire (The Hunger Games, #2)",
+        "title": "Mockingjay (The Hunger Games, #3)",
         "progress": null
       },
       {
@@ -55,11 +55,11 @@
   },
   "currentlyReading": [
     {
-      "title": "Catching Fire (The Hunger Games, #2)",
+      "title": "Mockingjay (The Hunger Games, #3)",
       "author": "Suzanne Collins",
-      "goodreadsId": "6148028",
+      "goodreadsId": "7260188",
       "isbn": "",
-      "image": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1586722941l/6148028.jpg",
+      "image": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1586722918l/7260188.jpg",
       "progress": null
     },
     {
