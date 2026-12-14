@@ -1,22 +1,19 @@
 {
-  "updated": "2026-12-07T04:17:35.857Z",
+  "updated": "2026-12-14T10:45:33.174Z",
   "lastSync": {
-    "at": "2026-12-07T04:17:35.857Z",
+    "at": "2026-12-14T10:45:33.174Z",
     "ok": true,
     "source": "github-actions",
-    "readingCount": 3,
+    "readingCount": 2,
     "upNextCount": 8,
     "changes": [
-      "Started Mockingjay (The Hunger Games, #3)",
-      "Left currently reading: Catching Fire (The Hunger Games, #2)"
+      "Left currently reading: Mockingjay (The Hunger Games, #3)",
+      "Up next: My Unfamiliar",
+      "Left up next: The Lamplighters"
     ],
     "warning": null,
     "error": null,
     "reading": [
-      {
-        "title": "Mockingjay (The Hunger Games, #3)",
-        "progress": null
-      },
       {
         "title": "A Court of Wings and Ruin (A Court of Thorns and Roses, #3)",
         "progress": 40
@@ -27,6 +24,9 @@
       }
     ],
     "upNext": [
+      {
+        "title": "My Unfamiliar"
+      },
       {
         "title": "Peculiar Stars"
       },
@@ -47,21 +47,10 @@
       },
       {
         "title": "Mad Mabel"
-      },
-      {
-        "title": "The Lamplighters"
       }
     ]
   },
   "currentlyReading": [
-    {
-      "title": "Mockingjay (The Hunger Games, #3)",
-      "author": "Suzanne Collins",
-      "goodreadsId": "7260188",
-      "isbn": "",
-      "image": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1586722918l/7260188.jpg",
-      "progress": null
-    },
     {
       "title": "A Court of Wings and Ruin (A Court of Thorns and Roses, #3)",
       "author": "Sarah J. Maas",
@@ -80,6 +69,13 @@
     }
   ],
   "upNext": [
+    {
+      "title": "My Unfamiliar",
+      "author": "Mara Rutherford",
+      "goodreadsId": "244967432",
+      "isbn": "9781250359902",
+      "image": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1768775002l/244967432.jpg"
+    },
     {
       "title": "Peculiar Stars",
       "author": "Rebecca Yarros",
@@ -128,13 +124,6 @@
       "goodreadsId": "231127044",
       "isbn": "1250284546",
       "image": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1775070793l/231127044._SY475_.jpg"
-    },
-    {
-      "title": "The Lamplighters",
-      "author": "Emma Stonex",
-      "goodreadsId": "60538347",
-      "isbn": "1984882171",
-      "image": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1646257003l/60538347.jpg"
     }
   ]
 }
