@@ -1,6 +1,14 @@
 {
   "events": [
     {
+      "at": "2026-12-15T16:49:48.415Z",
+      "type": "goodreads",
+      "ok": false,
+      "title": "Goodreads shelf sync failed",
+      "detail": "Goodreads profile did not include the currently-reading shelf.\nThe previous shelf was kept.",
+      "by": "github-actions"
+    },
+    {
       "at": "2026-12-14T10:45:33.174Z",
       "type": "goodreads",
       "ok": true,
@@ -310,14 +318,6 @@
       "ok": true,
       "title": "Updated Welsh meets Polish table",
       "detail": "Painting and photo saved. They show on the site after the rebuild (about a minute).",
-      "by": "sasha.l.barnes@gmail.com"
-    },
-    {
-      "at": "2026-10-12T15:11:41.017Z",
-      "type": "admin",
-      "ok": true,
-      "title": "Updated Bilbo Baggins",
-      "detail": "Painting saved. It shows on the site after the rebuild (about a minute).",
       "by": "sasha.l.barnes@gmail.com"
     }
   ]

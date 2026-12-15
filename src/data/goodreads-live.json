@@ -1,18 +1,14 @@
 {
   "updated": "2026-12-14T10:45:33.174Z",
   "lastSync": {
-    "at": "2026-12-14T10:45:33.174Z",
-    "ok": true,
+    "at": "2026-12-15T16:49:48.415Z",
+    "ok": false,
     "source": "github-actions",
     "readingCount": 2,
     "upNextCount": 8,
-    "changes": [
-      "Left currently reading: Mockingjay (The Hunger Games, #3)",
-      "Up next: My Unfamiliar",
-      "Left up next: The Lamplighters"
-    ],
+    "changes": [],
     "warning": null,
-    "error": null,
+    "error": "Goodreads profile did not include the currently-reading shelf.",
     "reading": [
       {
         "title": "A Court of Wings and Ruin (A Court of Thorns and Roses, #3)",
