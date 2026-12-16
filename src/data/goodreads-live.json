@@ -1,14 +1,14 @@
 {
-  "updated": "2026-12-14T10:45:33.174Z",
+  "updated": "2026-12-16T08:42:30.847Z",
   "lastSync": {
-    "at": "2026-12-16T08:20:57.055Z",
-    "ok": false,
+    "at": "2026-12-16T08:42:30.847Z",
+    "ok": true,
     "source": "github-actions",
     "readingCount": 2,
     "upNextCount": 8,
     "changes": [],
     "warning": null,
-    "error": "Goodreads profile did not include the currently-reading shelf.",
+    "error": null,
     "reading": [
       {
         "title": "A Court of Wings and Ruin (A Court of Thorns and Roses, #3)",
