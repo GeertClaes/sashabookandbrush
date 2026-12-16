@@ -26,6 +26,16 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
+          cache: npm
+      - run: npm ci
+      - name: Install Chromium
+        # Goodreads' profile page now sits behind an AWS WAF JS challenge, so
+        # the sync script drives headless Chromium (via playwright-core) to
+        # fetch it. Match the browser build to the pinned playwright-core
+        # version so playwright-core's launch() finds it.
+        run: |
+          npx -y "playwright@$(node -p "require('playwright-core/package.json').version")" \
+            install --with-deps chromium
       - name: Fetch shelves
         id: sync
         run: |

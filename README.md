@@ -70,6 +70,8 @@ Mark tokens as **Secret**.
 
 The Goodreads shelf is pulled by the **Sync Goodreads** GitHub Action (23:15 UTC). That commits `src/data/goodreads-live.json` only when the shelf changes. The Pages build does not call Goodreads: Cloudflare's build network is rejected with HTTP 403. The 00:00 UTC cron Worker then rebuilds `main` and publishes the committed file.
 
+The profile page is behind an AWS WAF JS challenge, so `scripts/sync-goodreads.mjs` drives headless Chromium (`playwright-core`) to fetch it instead of plain `curl`. The workflow installs that browser itself (`npx playwright install --with-deps chromium`). To run `npm run sync:goodreads` or the local admin's **Sync now** on your own machine, install it once with `npx playwright install chromium`.
+
 #### Cloudflare Access (lock `/admin` to Google)
 
 1. [Zero Trust](https://one.dash.cloudflare.com) → **Access** → **Applications** → **Add an application** → **Self-hosted**.

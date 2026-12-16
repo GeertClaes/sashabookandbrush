@@ -148,6 +148,21 @@ the resulting HTML string — no jsdom dependency needed. See
   `scripts/admin-server.mjs`) purely from CRLF/LF normalization on a
   Windows checkout. Run `git diff <file>` before adding one of these to a
   commit — if it's empty, leave the file out.
+- **The Goodreads profile page (`/user/show/...`) requires a real browser,
+  not `curl`.** It sits behind an AWS WAF JS challenge that returns an empty
+  challenge shell to plain HTTP clients; the book-detail pages and the
+  `grid_widget` endpoints (used for "Up next") are not challenged and still
+  work with `curl`. `scripts/sync-goodreads.mjs`'s `fetchProfileHtml()` uses
+  headless Chromium via `playwright-core` for that one page. `playwright-core`
+  (not the full `playwright` package) is a real `dependencies` entry
+  deliberately — it has no postinstall browser download, so it can't bloat or
+  break the Cloudflare Pages build's `npm install` just by being present (the
+  sync script's static import still needs the package to *resolve*, even
+  though the Pages build's `CF_PAGES === "1"` check exits before ever calling
+  `fetchProfileHtml()`). The GitHub Action installs the matching Chromium
+  build itself (`npx playwright@<same version as playwright-core> install
+  --with-deps chromium`); run `npx playwright install chromium` once locally
+  to use `npm run sync:goodreads` or the local admin's Sync now.
 - **`scripts/lib/goodreads-parse.mjs`** (the Goodreads *HTML shelf widget*
   parser used by `sync-goodreads.mjs`) and **`scripts/lib/goodreads-csv.mjs`**
   (the Goodreads *CSV export* parser used by `import-goodreads.mjs`) are

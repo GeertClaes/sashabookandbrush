@@ -2,6 +2,7 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import { execFile } from "node:child_process";
 import { promisify } from "node:util";
 import path from "node:path";
+import { chromium } from "playwright-core";
 import {
   ACTIVITY_FILE,
   appendActivity,
@@ -55,6 +56,39 @@ async function curlText(url, attempt = 1) {
     }
     if (status) throw new Error(`Goodreads returned HTTP ${status} for ${where}`);
     throw new Error(`Could not reach Goodreads (${where}).`);
+  }
+}
+
+// Goodreads now puts the public profile page (but not the book pages or the
+// grid widgets) behind an AWS WAF JavaScript challenge: a plain curl request
+// gets back an empty shell containing only a script that solves a token and
+// reloads the page. A real browser is needed to run that script, so this one
+// page is fetched with headless Chromium instead of curl.
+async function fetchProfileHtml(url, attempt = 1) {
+  let browser;
+  try {
+    browser = await chromium.launch();
+    const page = await browser.newPage({ userAgent: BROWSER_UA });
+    await page.goto(url, { waitUntil: "domcontentloaded", timeout: 45000 });
+    // The challenge script reloads the page once it has a token; wait for that
+    // reload instead of returning the challenge shell.
+    for (let i = 0; i < 3; i += 1) {
+      const html = await page.content();
+      if (!html.includes("awswaf.com")) return html;
+      await page
+        .waitForNavigation({ waitUntil: "domcontentloaded", timeout: 20000 })
+        .catch(() => {});
+    }
+    return await page.content();
+  } catch (error) {
+    if (attempt < 3) {
+      await sleep(attempt * 3000);
+      return fetchProfileHtml(url, attempt + 1);
+    }
+    const reason = error instanceof Error ? error.message : String(error);
+    throw new Error(`Could not reach Goodreads (profile page): ${reason}`);
+  } finally {
+    await browser?.close();
   }
 }
 
@@ -243,7 +277,7 @@ try {
     `https://www.goodreads.com/review/grid_widget/${USER_ID}` +
     "?cover_size=medium&num_books=8&order=d&shelf=to-read&sort=date_added&widget_id=1";
   const [profileHtml, widgetSource] = await Promise.all([
-    curlText(profileUrl),
+    fetchProfileHtml(profileUrl),
     curlText(widgetUrl),
   ]);
   const known = knownBooks([previous.currentlyReading, previous.upNext]);
