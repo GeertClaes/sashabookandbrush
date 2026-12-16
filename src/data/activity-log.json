@@ -1,6 +1,14 @@
 {
   "events": [
     {
+      "at": "2026-12-16T08:20:57.055Z",
+      "type": "goodreads",
+      "ok": false,
+      "title": "Goodreads shelf sync failed",
+      "detail": "Goodreads profile did not include the currently-reading shelf.\nThe previous shelf was kept.",
+      "by": "github-actions"
+    },
+    {
       "at": "2026-12-15T16:49:48.415Z",
       "type": "goodreads",
       "ok": false,
@@ -310,14 +318,6 @@
       "ok": true,
       "title": "Updated the about photo",
       "detail": "About and Work with me show it after the site rebuilds (about a minute).",
-      "by": "sasha.l.barnes@gmail.com"
-    },
-    {
-      "at": "2026-10-12T15:12:10.065Z",
-      "type": "admin",
-      "ok": true,
-      "title": "Updated Welsh meets Polish table",
-      "detail": "Painting and photo saved. They show on the site after the rebuild (about a minute).",
       "by": "sasha.l.barnes@gmail.com"
     }
   ]
