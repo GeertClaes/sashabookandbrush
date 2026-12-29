@@ -1,15 +1,21 @@
 {
-  "updated": "2026-12-16T08:42:30.847Z",
+  "updated": "2026-12-29T04:40:04.402Z",
   "lastSync": {
-    "at": "2026-12-16T08:42:30.847Z",
+    "at": "2026-12-29T04:40:04.402Z",
     "ok": true,
     "source": "github-actions",
-    "readingCount": 2,
+    "readingCount": 3,
     "upNextCount": 8,
-    "changes": [],
+    "changes": [
+      "Started The Ballad of Songbirds and Snakes (The Hunger Games, #0)"
+    ],
     "warning": null,
     "error": null,
     "reading": [
+      {
+        "title": "The Ballad of Songbirds and Snakes (The Hunger Games, #0)",
+        "progress": null
+      },
       {
         "title": "A Court of Wings and Ruin (A Court of Thorns and Roses, #3)",
         "progress": 40
@@ -47,6 +53,14 @@
     ]
   },
   "currentlyReading": [
+    {
+      "title": "The Ballad of Songbirds and Snakes (The Hunger Games, #0)",
+      "author": "Suzanne Collins",
+      "goodreadsId": "51901147",
+      "isbn": "",
+      "image": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1593892032l/51901147.jpg",
+      "progress": null
+    },
     {
       "title": "A Court of Wings and Ruin (A Court of Thorns and Roses, #3)",
       "author": "Sarah J. Maas",
