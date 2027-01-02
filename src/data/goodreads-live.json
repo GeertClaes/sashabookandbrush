@@ -1,17 +1,21 @@
 {
-  "updated": "2026-12-29T04:40:04.402Z",
+  "updated": "2027-01-02T03:31:47.890Z",
   "lastSync": {
-    "at": "2026-12-29T04:40:04.402Z",
+    "at": "2027-01-02T03:31:47.890Z",
     "ok": true,
     "source": "github-actions",
-    "readingCount": 3,
+    "readingCount": 4,
     "upNextCount": 8,
     "changes": [
-      "Started The Ballad of Songbirds and Snakes (The Hunger Games, #0)"
+      "Started Iron Flame (The Empyrean, #2)"
     ],
     "warning": null,
     "error": null,
     "reading": [
+      {
+        "title": "Iron Flame (The Empyrean, #2)",
+        "progress": 87
+      },
       {
         "title": "The Ballad of Songbirds and Snakes (The Hunger Games, #0)",
         "progress": null
@@ -53,6 +57,14 @@
     ]
   },
   "currentlyReading": [
+    {
+      "title": "Iron Flame (The Empyrean, #2)",
+      "author": "Rebecca Yarros",
+      "goodreadsId": "90202302",
+      "isbn": "",
+      "image": "https://i.gr-assets.com/images/S/compressed.photo.goodreads.com/books/1706724269l/90202302.jpg",
+      "progress": 87
+    },
     {
       "title": "The Ballad of Songbirds and Snakes (The Hunger Games, #0)",
       "author": "Suzanne Collins",
